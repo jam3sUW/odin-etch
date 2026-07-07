@@ -1,0 +1,36 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container {
+    width: 720px;
+    height: 720px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.row {
+    flex: 1;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+}
+
+.square {
+    flex: 1;
+    width: 32px;
+    background-color: lightgrey;
+}
+
+.hover {
+    background-color: slategrey;
+}
